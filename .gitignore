@@ -1,0 +1,9 @@
+*.txt
+*.egg-info
+__pycache__
+*.txt
+*.swp
+*.pyc
+tags
+
+
